@@ -1,18 +1,18 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+*.qlf        
+*.po         
+*.plt        
+*.wam        
 
-# Other files and folders
-.settings/
+*~
+*.swp
+*.tmp
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+*.log
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+.DS_Store
+Thumbs.db
